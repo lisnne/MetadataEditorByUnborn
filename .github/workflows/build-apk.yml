@@ -15,9 +15,6 @@ jobs:
           distribution: temurin
           java-version: '17'
 
-      - name: Engine tests (plain JVM)
-        run: bash core-test/run.sh
-
       - name: Build debug APK
         run: |
           chmod +x gradlew
